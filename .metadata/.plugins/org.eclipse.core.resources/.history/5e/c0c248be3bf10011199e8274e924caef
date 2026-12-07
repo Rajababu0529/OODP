@@ -1,0 +1,14 @@
+package Tutorial;
+
+public class Employee extends Person{
+
+	int employeeId;
+	
+	public Employee(String n , int a , int id) {
+		name = n;
+		age = a;
+		employeeId = id;
+	}
+	
+	
+}

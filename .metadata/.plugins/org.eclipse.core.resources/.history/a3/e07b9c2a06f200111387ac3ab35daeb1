@@ -1,0 +1,30 @@
+package Workshop;
+
+interface Readable {
+	
+	public void read();
+}
+
+interface Writable{
+	
+	public void write();
+}
+
+class Book implements Readable,Writable{
+	
+	@Override
+	public void read() {
+		
+	}
+	
+}
+
+
+public class multipleInheritByInterface {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

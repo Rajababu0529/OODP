@@ -1,0 +1,22 @@
+package Workshop;
+
+class Person{
+	public void displayInfo() {
+		
+	}
+}
+
+class Employee{
+	public void displayRole() {
+		
+	}
+}
+
+public class multipleInheritence {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,23 @@
+package Workshop;
+
+abstract class Shape{
+	
+	public abstract void area();
+}
+
+class Circle extends Shape{
+	
+	@Override
+	public void area() {
+		
+	}
+}
+
+public class abstractMethod {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

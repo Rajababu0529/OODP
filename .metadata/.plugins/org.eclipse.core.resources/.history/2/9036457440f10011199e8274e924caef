@@ -1,0 +1,29 @@
+package Tutorial;
+
+class Shape {
+	String color;
+	
+	void printArea() {
+		System.out.println("This is area of Shape .");
+	};
+}
+
+class Rectangle extends Shape{
+	int length;
+	int width;
+	
+	public Rectangle (String color , int length , int width) {
+		super.color = color;
+		this.length = length;
+		this.width = width;
+	}
+}
+
+public class Task6 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

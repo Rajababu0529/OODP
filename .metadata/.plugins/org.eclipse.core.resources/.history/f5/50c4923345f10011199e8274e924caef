@@ -1,0 +1,51 @@
+package Tutorial;
+
+abstract class Employees{
+	
+	String name;
+	int employeeId;
+	
+	public Employees(String name, int employeeId) {
+		this.name = name ;
+		this.employeeId = employeeId;
+	}
+	
+	abstract void calculateSalary();
+	
+	void getDetails() {
+		System.out.println("The name of the employee is " + name + " whose employeeId is " + employeeId + ".");
+		
+	}
+}
+
+class FullTimeEmployee extends Employees{
+	
+	double monthlySalary;
+	
+	FullTimeEmployee(String name , int employeeId , double monthlySalary){
+		super(name , employeeId);
+		this.monthlySalary = monthlySalary;
+	}
+	
+	@Override 
+	void calculateSalary(){
+		
+	}
+}
+
+class PartTimeEmployee extends Employees{
+	
+	@Override
+	public void calculateSalary() {
+		
+	}
+}
+
+public class Task9 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

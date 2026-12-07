@@ -1,0 +1,20 @@
+package Workshop;
+
+class Vehicle{
+	public void start() {
+		
+	}
+}
+
+class Car extends Vehicle{
+	
+}
+
+public class parentMethods {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

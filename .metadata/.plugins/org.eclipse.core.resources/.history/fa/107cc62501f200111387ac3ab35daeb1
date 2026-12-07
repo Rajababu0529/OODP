@@ -1,0 +1,14 @@
+package Workshop;
+
+interface Flyable{
+	void fly();
+}
+
+public class hybridInheritance {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

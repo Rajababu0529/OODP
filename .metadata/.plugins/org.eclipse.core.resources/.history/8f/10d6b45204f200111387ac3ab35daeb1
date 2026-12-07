@@ -1,0 +1,17 @@
+package Workshop;
+
+abstract class Appliance{
+	
+	public void turnOn() {
+		
+	}
+}
+
+public class concreteMethod {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

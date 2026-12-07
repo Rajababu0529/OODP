@@ -1,0 +1,20 @@
+package Workshop;
+
+interface Readable {
+	
+	public void read();
+}
+
+interface Writable{
+	
+	public void write();
+}
+
+public class multipleInheritByInterface {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

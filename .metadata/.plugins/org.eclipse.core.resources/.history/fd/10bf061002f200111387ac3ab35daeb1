@@ -1,0 +1,17 @@
+package Workshop;
+
+class Animall{
+	
+	public Animall() {
+		System.out.println("Animal created.");
+	}
+}
+
+public class parentConstructor {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

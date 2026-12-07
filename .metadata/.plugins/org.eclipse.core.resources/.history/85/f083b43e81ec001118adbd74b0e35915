@@ -1,0 +1,12 @@
+package Week1Workshop;
+
+import java.util.Scanner;
+
+public class qn5 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

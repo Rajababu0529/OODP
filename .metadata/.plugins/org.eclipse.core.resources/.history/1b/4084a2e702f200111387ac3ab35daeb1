@@ -1,0 +1,26 @@
+package Workshop;
+
+class Vehicles{
+	public void start() {
+		System.out.println("Vehicle started.");
+	}
+}
+
+class Cars extends Vehicles{
+	
+	@Override
+	public void start() {
+		
+	}
+}
+
+
+
+public class parentMethods {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

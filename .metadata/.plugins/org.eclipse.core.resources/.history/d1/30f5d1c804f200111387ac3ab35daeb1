@@ -1,0 +1,10 @@
+package Workshop;
+
+public class interfaceImplementation {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

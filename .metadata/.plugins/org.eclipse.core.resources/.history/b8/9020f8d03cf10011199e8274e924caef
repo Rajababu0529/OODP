@@ -1,0 +1,20 @@
+package Tutorial;
+
+
+class GrandParent {
+	void displayGrant() {
+		System.out.println("I am GrandParent");
+	}
+}
+
+class Parent extends GrandParent {
+	System.out.println("I am Parent");
+}
+public class Task4 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

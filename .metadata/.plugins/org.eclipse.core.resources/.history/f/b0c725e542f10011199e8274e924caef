@@ -1,0 +1,29 @@
+package Tutorial;
+
+abstract class Employees{
+	public abstract void calculateSalary();
+	
+	public void getDetails() {
+		
+	}
+}
+
+class FullTimeEmployee extends Employees{
+	@Override 
+	public void calculateSalary(){
+		
+	}
+}
+
+class PartTimeEmployee{
+	
+}
+
+public class Task9 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

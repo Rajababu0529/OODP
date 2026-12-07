@@ -1,0 +1,14 @@
+package Workshop;
+
+interface Runnable{
+	
+}
+
+public class interfaceImplementation {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

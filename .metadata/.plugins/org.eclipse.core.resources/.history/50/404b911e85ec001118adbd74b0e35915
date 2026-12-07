@@ -1,0 +1,7 @@
+package Week1Workshop;
+
+public class rectangle {
+
+	int width ;
+	int height;
+}
